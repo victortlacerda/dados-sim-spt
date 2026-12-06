@@ -41,7 +41,7 @@ verdade conhecida em cada caso. A base teórica é a abordagem energética de **
 | `resultados/` | resumo, experimentos E1–E3 e log (cópia de `saida/`) |
 | `figuras/` | figuras do artigo |
 | `testes/` | verificações |
-| `referencias/, docs/` | referências ABNT; manual técnico anterior e regras COBRAMSEG |
+| `referencias/, docs/` | referências ABNT; manual técnico anterior |
 
 ## Relação com outros repositórios
 
@@ -50,11 +50,9 @@ verdade conhecida em cada caso. A base teórica é a abordagem energética de **
 
 ---
 
-# Rascunho do artigo — formato COBRAMSEG 2026
+# Rascunho do artigo
 
-> Regras em [`docs/COBRAMSEG2026.md`](docs/COBRAMSEG2026.md): **4 a 8 páginas**, template oficial, sem divulgação comercial, resumo + abstract, referências ABNT. Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
-
-**Tema do congresso sugerido:** Ensaios de campo / investigação geotécnica
+> Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
 
 **Título:** Energia no amostrador do SPT pela equação da onda: o efeito do comprimento das hastes, do equipamento e das luvas
 
@@ -64,7 +62,7 @@ verdade conhecida em cada caso. A base teórica é a abordagem energética de **
 
 ## RESUMO
 
-[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; conferir o limite de palavras no template (sugestão: até 200 palavras)]
+[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; sugestão: até 200 palavras]
 
 [Rascunho] O ensaio SPT foi simulado como equação da onda com gravidade, incluindo martelo, coxim, hastes com luvas e
 amostrador. Em 3600 ensaios sintéticos, a eficiência η3 caiu com o comprimento das hastes a uma taxa de 0,0013 a
@@ -113,7 +111,7 @@ eficiência nominal apresentou erro mediano de −3 %, com 90 % dos casos entre 
 
 [REFERÊNCIAS — ABNT NBR 6023, ordem alfabética; só o que for citado no texto. Lista de trabalho em [`referencias/REFERENCIAS.md`](referencias/REFERENCIAS.md)]
 
-## Orçamento de páginas (meta: 8 páginas no template)
+## Orçamento de páginas (estimativa)
 
 | parte | páginas | figuras/tabelas |
 |---|---|---|
