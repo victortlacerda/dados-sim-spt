@@ -1,0 +1,2 @@
+2026-11-30 22:41 | experimentos | 317 s
+2026-11-30 23:14 | banco SPT | modo curva | 3600 casos | 1998 s | 1.80 casos/s | 8 núcleos | semente 2026

@@ -3,3 +3,6 @@ saida_*/
 __pycache__/
 *.pyc
 .venv/
+.pytest_cache/
+senha*.txt
+*.log
